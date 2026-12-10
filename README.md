@@ -72,7 +72,7 @@ Neon is a serverless Postgres platform that provides fully managed, scalable Pos
 
 Everything profiled for Neon is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/neon/](https://apis.io/providers/neon/)** — or go straight to one of the APIs or properties below.
 
-### APIs (13)
+### APIs (31)
 
 - [Neon Data API](https://apis.io/apis/neon/data-api/) — The Neon Data API provides a secure, stateless HTTP interface to Neon Postgres databases, allowing developers to access and manage data directly from web…
 - [Neon Serverless Driver](https://apis.io/apis/neon/serverless-driver/) — The Neon Serverless Driver is a low-latency JavaScript and TypeScript driver that enables querying Neon Postgres databases from serverless and edge…
@@ -87,16 +87,35 @@ Everything profiled for Neon is published on APIs.io rather than in this reposit
 - [Neon Operations API](https://apis.io/apis/neon/neon-operations-api/) — View and manage operations for a project. Operations track the progress and status of actions performed on project resources.
 - [Neon Projects API](https://apis.io/apis/neon/neon-projects-api/) — Manage Neon projects. A project is the top-level object in the Neon hierarchy containing branches, databases, roles, and compute endpoints.
 - [Neon Roles API](https://apis.io/apis/neon/neon-roles-api/) — Manage Postgres roles within a branch. Roles control database access and permissions.
+- [Neon AI Gateway API](https://apis.io/apis/neon/neon-ai-gateway-api/) — These methods allow you to inspect the AI Gateway endpoint for your Neon branches.
+- [Neon API Key API](https://apis.io/apis/neon/neon-api-key-api/) — These methods allow you to create and manage API keys for your Neon account. For related information, see [Manage API…
+- [Neon Auth (legacy) API](https://apis.io/apis/neon/neon-auth-legacy-api/) — These methods allow you to create and manage Neon Auth projects. Deprecated. See routes with the `Auth` tag instead.
+- [Neon Branch API](https://apis.io/apis/neon/neon-branch-api/) — These methods allow you to create and manage branches in your Neon project. For related information, see [Manage…
+- [Neon Buckets API](https://apis.io/apis/neon/neon-buckets-api/) — These methods allow you to create and manage branchable object storage buckets and their objects.
+- [Neon Credentials API](https://apis.io/apis/neon/neon-credentials-api/) — These methods allow you to issue and manage scoped credentials on your Neon branches.
+- [Neon Data API](https://apis.io/apis/neon/neon-dataapi-api/) — The DataAPI API from Neon, for dataapi.
+- [Neon Endpoint API](https://apis.io/apis/neon/neon-endpoint-api/) — These methods allow you to create and manage compute endpoints in your Neon project. For related information, see [Manage compute…
+- [Neon Functions API](https://apis.io/apis/neon/neon-functions-api/) — These methods allow you to create and manage functions on your Neon branches.
+- [Neon Logs API](https://apis.io/apis/neon/neon-logs-api/) — These methods allow you to query logs emitted by services running on your Neon branches.
+- [Neon Operation API](https://apis.io/apis/neon/neon-operation-api/) — These methods allow you to view operation details for your Neon project. For related information, see [Operations](https://neon.com/docs/manage/operations).
+- [Neon Organizations API](https://apis.io/apis/neon/neon-organizations-api/) — These methods allow you to manage your Neon organizations.
+- [Neon Project API](https://apis.io/apis/neon/neon-project-api/) — These methods allow you to create and manage Neon projects. For related information, see [Manage projects](https://neon.com/docs/manage/projects).
+- [Neon Realtime API](https://apis.io/apis/neon/neon-realtime-api/) — These methods allow you to enable and manage Realtime on your branches.
+- [Neon Region API](https://apis.io/apis/neon/neon-region-api/) — These methods allow you to inspect Neon regions.
+- [Neon Snapshot API](https://apis.io/apis/neon/neon-snapshot-api/) — These methods allow you to create and manage snapshots.
+- [Neon Storage API](https://apis.io/apis/neon/neon-storage-api/) — These methods allow you to inspect branchable object storage state for Neon branches.
+- [Neon Users API](https://apis.io/apis/neon/neon-users-api/) — These methods allow you to manage your Neon user account.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Neon Auth Webhook Events](https://apis.io/asyncapis/neon/neon-auth-webhooks-asyncapi/)
+- [Neon Webhooks](https://apis.io/asyncapis/neon/neon-webhooks/)
 
 #### Event channels (1)
 
@@ -124,36 +143,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Neon Agentic Access](https://apis.io/agentic-access/neon/neon-agentic-access/)
 
-#### JSON Schema (30)
+#### JSON Schema (52)
 
 The data models the API reads and writes.
 
+- [ApiKey](https://apis.io/schemas/neon/neon-api-key/)
+- [ApiKeyCreateRequest](https://apis.io/schemas/neon/neon-api-key-create-request/)
+- [ApiKeyCreateResponse](https://apis.io/schemas/neon/neon-api-key-create-response/)
 - [ApiKey](https://apis.io/schemas/neon/neon-apikey/)
 - [ApiKeyCreateRequest](https://apis.io/schemas/neon/neon-apikeycreaterequest/)
 - [ApiKeyCreateResponse](https://apis.io/schemas/neon/neon-apikeycreateresponse/)
+- [AuthConfig](https://apis.io/schemas/neon/neon-auth-config/)
+- [AuthConfigUpdate](https://apis.io/schemas/neon/neon-auth-config-update/)
 - [AuthConfig](https://apis.io/schemas/neon/neon-authconfig/)
 - [AuthConfigUpdate](https://apis.io/schemas/neon/neon-authconfigupdate/)
 - [Neon Branch](https://apis.io/schemas/neon/neon-branch/)
+- [BranchCreateRequest](https://apis.io/schemas/neon/neon-branch-create-request/)
+- [BranchUpdateRequest](https://apis.io/schemas/neon/neon-branch-update-request/)
 - [BranchCreateRequest](https://apis.io/schemas/neon/neon-branchcreaterequest/)
 - [BranchUpdateRequest](https://apis.io/schemas/neon/neon-branchupdaterequest/)
+- [ConnectionUri](https://apis.io/schemas/neon/neon-connection-uri/)
 - [ConnectionUri](https://apis.io/schemas/neon/neon-connectionuri/)
+- [ConsumptionHistoryPerAccount](https://apis.io/schemas/neon/neon-consumption-history-per-account/)
+- [ConsumptionHistoryPerProject](https://apis.io/schemas/neon/neon-consumption-history-per-project/)
 - [ConsumptionHistoryPerAccount](https://apis.io/schemas/neon/neon-consumptionhistoryperaccount/)
 - [ConsumptionHistoryPerProject](https://apis.io/schemas/neon/neon-consumptionhistoryperproject/)
 - [ConsumptionMetric](https://apis.io/schemas/neon/neon-consumptionmetric/)
+- [DataApiConfig](https://apis.io/schemas/neon/neon-data-api-config/)
+- [DataApiConfigUpdate](https://apis.io/schemas/neon/neon-data-api-config-update/)
 - [DataApiConfig](https://apis.io/schemas/neon/neon-dataapiconfig/)
-- [DataApiConfigUpdate](https://apis.io/schemas/neon/neon-dataapiconfigupdate/)
-- [Database](https://apis.io/schemas/neon/neon-database/)
-- [DatabaseCreateRequest](https://apis.io/schemas/neon/neon-databasecreaterequest/)
-- [DatabaseUpdateRequest](https://apis.io/schemas/neon/neon-databaseupdaterequest/)
-- [Neon Compute Endpoint](https://apis.io/schemas/neon/neon-endpoint/)
-- [EndpointCreateRequest](https://apis.io/schemas/neon/neon-endpointcreaterequest/)
-- [EndpointUpdateRequest](https://apis.io/schemas/neon/neon-endpointupdaterequest/)
-- [OAuthProvider](https://apis.io/schemas/neon/neon-oauthprovider/)
-- [OAuthProviderCreateRequest](https://apis.io/schemas/neon/neon-oauthprovidercreaterequest/)
-- [OAuthProviderUpdateRequest](https://apis.io/schemas/neon/neon-oauthproviderupdaterequest/)
-- [Neon Operation](https://apis.io/schemas/neon/neon-operation/)
-- [Pagination](https://apis.io/schemas/neon/neon-pagination/)
-- …and 5 more published on APIs.io
+- …and 27 more published on APIs.io
 
 #### JSON Structure (1)
 
@@ -199,12 +218,28 @@ Postman and Open Collection request collections.
 - [Neon Management API Keys Projects API](https://apis.io/collections/neon/postman-neon-projects-api/)
 - [Neon Management API Keys Roles API](https://apis.io/collections/neon/postman-neon-roles-api/)
 
-#### Governance rules (2)
+#### Overlays (10)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Neon Api Keys Api Phrasing Overlay](https://apis.io/overlays/neon/neon-api-keys-api-phrasing-overlay/)
+- [Neon Auth Api Phrasing Overlay](https://apis.io/overlays/neon/neon-auth-api-phrasing-overlay/)
+- [Neon Branches Api Phrasing Overlay](https://apis.io/overlays/neon/neon-branches-api-phrasing-overlay/)
+- [Neon Consumption Api Phrasing Overlay](https://apis.io/overlays/neon/neon-consumption-api-phrasing-overlay/)
+- [Neon Data Api Api Phrasing Overlay](https://apis.io/overlays/neon/neon-data-api-api-phrasing-overlay/)
+- [Neon Databases Api Phrasing Overlay](https://apis.io/overlays/neon/neon-databases-api-phrasing-overlay/)
+- [Neon Endpoints Api Phrasing Overlay](https://apis.io/overlays/neon/neon-endpoints-api-phrasing-overlay/)
+- [Neon Operations Api Phrasing Overlay](https://apis.io/overlays/neon/neon-operations-api-phrasing-overlay/)
+- [Neon Projects Api Phrasing Overlay](https://apis.io/overlays/neon/neon-projects-api-phrasing-overlay/)
+- [Neon Roles Api Phrasing Overlay](https://apis.io/overlays/neon/neon-roles-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Neon — asyncapi rules](https://apis.io/rules/neon/neon-asyncapi-spectral-rules/)
 - [Neon — jsonschema rules](https://apis.io/rules/neon/neon-jsonschema-spectral-rules/)
+- [Neon API Rules](https://apis.io/rules/neon/neon-rules/)
 
 #### Security (4)
 
@@ -215,11 +250,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Neon Trust Center](https://apis.io/security/neon/neon-trust-center/)
 - [Neon Vulnerability Disclosure](https://apis.io/security/neon/neon-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Neon Plans Pricing](https://apis.io/plans/neon/neon-plans-pricing/)
+- [Neon Price Estimates](https://apis.io/plans/neon/neon-price-estimates/)
 
 #### Rate limits (1)
 
@@ -238,9 +274,14 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://neon.com)
+- [Getting started](https://neon.com/docs/realtime/quickstart)
+- [API reference](https://neon.com/docs/reference/api)
 - [Pricing](https://neon.com/pricing)
 - [Support](https://neon.com/docs/introduction/support)
+- [Changelog](https://neon.com/docs/changelog)
 - [Blog](https://neon.com/blog)
+- [Security](https://neon.com/security)
+- [Compliance](https://trust.neon.com/)
 - [Terms of service](https://neon.com/terms-of-service)
 - [Privacy policy](https://neon.com/privacy-policy)
 - [GitHub](https://github.com/neondatabase)
@@ -248,18 +289,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.4** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 62.7 |
+| Contract quality | 64.4 |
 | Contract governance | 13.6 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 45.7 |
-| Access clarity | 53.9 |
+| Access clarity | 80.9 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 25.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -272,10 +313,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -284,6 +325,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
