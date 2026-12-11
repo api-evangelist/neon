@@ -143,36 +143,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Neon Agentic Access](https://apis.io/agentic-access/neon/neon-agentic-access/)
 
-#### JSON Schema (52)
+#### JSON Schema (117)
 
 The data models the API reads and writes.
 
+- [ActiveRegionsResponse](https://apis.io/schemas/neon/neon-active-regions-response/)
+- [AddProjectJWKSRequest](https://apis.io/schemas/neon/neon-add-project-jwksrequest/)
+- [AdvisorIssue](https://apis.io/schemas/neon/neon-advisor-issue/)
+- [AnonymizedBranchStatusResponse](https://apis.io/schemas/neon/neon-anonymized-branch-status-response/)
 - [ApiKey](https://apis.io/schemas/neon/neon-api-key/)
 - [ApiKeyCreateRequest](https://apis.io/schemas/neon/neon-api-key-create-request/)
 - [ApiKeyCreateResponse](https://apis.io/schemas/neon/neon-api-key-create-response/)
+- [ApiKeyRevokeResponse](https://apis.io/schemas/neon/neon-api-key-revoke-response/)
+- [ApiKeysListResponseItem](https://apis.io/schemas/neon/neon-api-keys-list-response-item/)
 - [ApiKey](https://apis.io/schemas/neon/neon-apikey/)
 - [ApiKeyCreateRequest](https://apis.io/schemas/neon/neon-apikeycreaterequest/)
 - [ApiKeyCreateResponse](https://apis.io/schemas/neon/neon-apikeycreateresponse/)
 - [AuthConfig](https://apis.io/schemas/neon/neon-auth-config/)
 - [AuthConfigUpdate](https://apis.io/schemas/neon/neon-auth-config-update/)
+- [AuthDetailsResponse](https://apis.io/schemas/neon/neon-auth-details-response/)
 - [AuthConfig](https://apis.io/schemas/neon/neon-authconfig/)
 - [AuthConfigUpdate](https://apis.io/schemas/neon/neon-authconfigupdate/)
+- [BackupSchedule](https://apis.io/schemas/neon/neon-backup-schedule/)
 - [Neon Branch](https://apis.io/schemas/neon/neon-branch/)
+- [BranchAiGateway](https://apis.io/schemas/neon/neon-branch-ai-gateway/)
+- [BranchAnonymizedCreateRequest](https://apis.io/schemas/neon/neon-branch-anonymized-create-request/)
 - [BranchCreateRequest](https://apis.io/schemas/neon/neon-branch-create-request/)
+- [BranchRestoreRequest](https://apis.io/schemas/neon/neon-branch-restore-request/)
+- [BranchStorage](https://apis.io/schemas/neon/neon-branch-storage/)
 - [BranchUpdateRequest](https://apis.io/schemas/neon/neon-branch-update-request/)
-- [BranchCreateRequest](https://apis.io/schemas/neon/neon-branchcreaterequest/)
-- [BranchUpdateRequest](https://apis.io/schemas/neon/neon-branchupdaterequest/)
-- [ConnectionUri](https://apis.io/schemas/neon/neon-connection-uri/)
-- [ConnectionUri](https://apis.io/schemas/neon/neon-connectionuri/)
-- [ConsumptionHistoryPerAccount](https://apis.io/schemas/neon/neon-consumption-history-per-account/)
-- [ConsumptionHistoryPerProject](https://apis.io/schemas/neon/neon-consumption-history-per-project/)
-- [ConsumptionHistoryPerAccount](https://apis.io/schemas/neon/neon-consumptionhistoryperaccount/)
-- [ConsumptionHistoryPerProject](https://apis.io/schemas/neon/neon-consumptionhistoryperproject/)
-- [ConsumptionMetric](https://apis.io/schemas/neon/neon-consumptionmetric/)
-- [DataApiConfig](https://apis.io/schemas/neon/neon-data-api-config/)
-- [DataApiConfigUpdate](https://apis.io/schemas/neon/neon-data-api-config-update/)
-- [DataApiConfig](https://apis.io/schemas/neon/neon-dataapiconfig/)
-- …and 27 more published on APIs.io
+- …and 92 more published on APIs.io
 
 #### JSON Structure (1)
 
